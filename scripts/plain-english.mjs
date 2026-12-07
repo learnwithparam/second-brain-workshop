@@ -1,7 +1,6 @@
-// Plain-writing rules W1 to W14 for teach pages (docs/FRAMEWORK.md, section 4).
-// A port of scripts/plain-english.ts in the workshop repos: proseOf, sentencesOf, syllablesIn,
-// readingGrade and SIMPLER_WORDS behave the same there and here.
-// Each rule returns a list of messages. Nothing here reads a file or exits.
+// Plain-writing rules W1 to W14 for teach pages (docs/FRAMEWORK.md, section 4), each returning messages.
+// A port of the workshop repos' scripts/plain-english.ts: proseOf, sentencesOf, syllablesIn, readingGrade
+// and SIMPLER_WORDS behave the same there and here. Nothing here reads a file or exits.
 
 export const LONGEST_SENTENCE = 25;
 export const LONGEST_PARAGRAPH = 5;

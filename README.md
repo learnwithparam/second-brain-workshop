@@ -60,6 +60,8 @@ Expect: `vault/ and inbox/ are back to the starting notes.`
 
 <!-- canvas -->
 ![Look at the second brain that runs today.](docs/images/canvas/look-at-the-second-brain-that-runs-today.svg)
+
+> **Shows:** the whole second brain as it runs today. Your inbox and the rules go into Claude Code. **Point at:** the two ways in, the command line and MCP.
 <!-- /canvas -->
 
 Read the picture from left to right. Your inbox and the rules go into Claude Code. Claude Code calls the brain through the command line. The MCP way in can be used by other apps. Both ways in call the same core, and the core writes to `vault/`.
