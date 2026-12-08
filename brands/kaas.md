@@ -1,13 +1,13 @@
 # kaas
 
-Who reads it: CTOs and founders who pay for AI work that must run in production.
+Who reads it: tech leaders and business owners who pay for AI work that must work for real users.
 
 ## Good
-- Names the cost, the risk or the time saved.
-- Shows how a team checks the work before it ships.
-- Comes from a real client job, with the client's name removed.
+- It tells you the cost, the risk, or how much time you save.
+- Shows how a team checks the work before it goes live.
+- It comes from a real job for a customer, and we hide the customer's name.
 
 ## Bad
-- A toy demo that never meets real data.
-- A claim about speed with no number.
-- Advice that skips who approves the change.
+- A simple demo that never uses real data.
+- A claim that something is fast, but gives no number.
+- Advice that does not say who must say yes to the change.
