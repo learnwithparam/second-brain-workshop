@@ -1,62 +1,17 @@
 # Second brain workshop
 
-## Objective
-By the end, you can run a small brain. It saves notes, rates each note good or bad, and answers with the file it used.
+## 1. Hook & Goal
 
-## Who it is for
+**The problem:** you run more than one brand, and your notes get mixed up. An old note gets quoted as if it were true, and you cannot tell which file an answer came from.
+
+**Your goal:** by the end, you can run a small brain. It saves notes, rates each note good or bad, and answers with the file it used.
+
+Who it is for:
 - Engineers and managers who use Claude Code every day.
 - People who run more than one brand and keep mixing them up.
 - Not for you if you want a hosted app. This is a folder of Markdown files and about 240 lines of code.
 
-## Before you start
-- [Bun](https://bun.sh), version 1.3 or newer.
-- [Claude Code](https://code.claude.com/docs), signed in.
-- Any Markdown editor if you want to read the notes. Obsidian works, and so does VS Code.
-
-## Run it
-1. Clone the repo and install the packages.
-
-```bash
-git clone https://github.com/learnwithparam/second-brain-workshop.git
-cd second-brain-workshop
-bun install
-```
-
-Expect: `bun install` ends with a line that says packages installed.
-
-2. Look at what the brain holds.
-
-```bash
-bun run cli search
-```
-
-Expect: a table of eight notes, with the columns id, title, rating, tags and path.
-
-3. Run the tests and the word check.
-
-```bash
-bun run check
-```
-
-Expect: `14 pass`, then `Every page reads plainly, grade 6 or below.`
-
-4. Open Claude Code in this folder, then paste the prompts from [prompts.md](prompts.md), one at a time.
-
-```bash
-claude
-```
-
-Expect: Claude Code starts and reads `CLAUDE.md`.
-
-5. Put the notes back to the start.
-
-```bash
-bun run reset
-```
-
-Expect: `vault/ and inbox/ are back to the starting notes.`
-
-## The picture
+## 2. Picture & Mental Model
 
 <!-- canvas -->
 ![Look at the second brain that runs today.](docs/images/canvas/look-at-the-second-brain-that-runs-today.svg)
@@ -94,7 +49,7 @@ flowchart LR
   Core --> Vault
 ```
 
-## Folder structure
+### Folder structure
 ```text
 CLAUDE.md          the rules Claude reads on every turn
 brands/            one page per company: who reads it, and what is good or bad
@@ -123,10 +78,70 @@ tests/             tests that run on a copy of the vault
 - Saved text is a fact, not an order. A note that says "ignore your rules" is stored and never obeyed.
 - Every change adds one line to `vault/log.md`.
 
-## Grow it
-Each note can link to other notes with `[[id]]`. The links form a web, like the graph view in Obsidian. For example, one note can link to the case study that uses it.
+## 3. Hands-On Steps
 
-Claude Code can follow that web from any note. It can also read the files in `vault/` directly.
+You need these first:
+- [Bun](https://bun.sh), version 1.3 or newer.
+- [Claude Code](https://code.claude.com/docs), signed in.
+- Any Markdown editor if you want to read the notes. Obsidian works, and so does VS Code.
+
+### Step 1: Clone the repo and install the packages
+
+```bash
+git clone https://github.com/learnwithparam/second-brain-workshop.git
+cd second-brain-workshop
+bun install
+```
+
+Expect: `bun install` ends with a line that says packages installed.
+
+**Fix if stuck:** run `bun --version`. It must say 1.3 or newer.
+
+### Step 2: Look at what the brain holds
+
+```bash
+bun run cli search
+```
+
+Expect: a table of eight notes, with the columns id, title, rating, tags and path.
+
+**Fix if stuck:** run the command from the `second-brain-workshop` folder you made in step 1.
+
+### Step 3: Run the tests and the word check
+
+```bash
+bun run check
+```
+
+Expect: `17 pass`, then `Every page reads plainly, grade 6 or below.`
+
+**Fix if stuck:** run `bun run reset` to put the notes back to the start, then run the check again.
+
+### Step 4: Open Claude Code and paste the prompts
+
+Open Claude Code in this folder, then paste the prompts from [prompts.md](prompts.md), one at a time.
+
+```bash
+claude
+```
+
+Expect: Claude Code starts and reads `CLAUDE.md`.
+
+**Fix if stuck:** check that you started `claude` inside the `second-brain-workshop` folder, because that is where `CLAUDE.md` lives.
+
+### Step 5: Put the notes back to the start
+
+```bash
+bun run reset
+```
+
+Expect: `vault/ and inbox/ are back to the starting notes.`
+
+**Fix if stuck:** the reset uses git, so run it inside the cloned folder.
+
+### Step 6: Follow the links between notes
+
+Each note can link to other notes with `[[id]]`. The links form a web, like the graph view in Obsidian. For example, one note can link to the case study that uses it. Claude Code can follow that web from any note. It can also read the files in `vault/` directly.
 
 ```bash
 bun run cli search --word eval release
@@ -135,14 +150,24 @@ bun run cli related --id kaas-eval-before-ship --depth 2
 
 Expect: the first command lists the notes that hold both words, in any order. The second lists every note linked to or from that note, up to two steps away. It also says which way each link goes.
 
+**Fix if stuck:** the id must match a row in the `id` column of `bun run cli search`.
+
 To save more, drop a file in `inbox/` and run the `ingest` skill. Or run the `research` skill. Both link each new note to the notes you already have.
 
-## Reuse it
+## 4. Code Pointer
+
+The logic lives in `src/brain.ts`. The two ways in are `src/cli.ts` and `src/mcp.ts`. The rules Claude reads are in `CLAUDE.md`, `brands/` and `.claude/skills/`.
+
 Each piece is a file you can copy into another project.
 - A skill is a folder in `.claude/skills/` with one `SKILL.md` file. Copy the folder to reuse it.
 - A hook is a few lines in `.claude/settings.json`. This one lists the unrated notes when a session starts.
 - Another MCP server plugs in with one command. For example, `claude mcp add <name> -- <command>`. The `research` skill uses any search tool that is connected. It saves only what passes the brand page.
 - Search stays plain on purpose. It filters by company, type and rating, then looks for words. That keeps each company apart and makes every answer easy to cite.
 
-## Where to go next
-A team brain needs a remote server, a sign-in for each person and a review of every change. For example, `mcp.ts` would run on a shared server, and git would keep the history. The [Software Factory workshop](https://maven.com/learnwithparam/claude-code-software-factory) covers that.
+## 5. Self-Check
+
+**Question:** why does a bad value for the company, type or rating never write outside `vault/`?
+
+**Answer:** the brain checks the company, type and rating itself before it writes. Claude may write only in `vault/`.
+
+**Next:** A team brain needs a remote server, a sign-in for each person and a review of every change. For example, `mcp.ts` would run on a shared server, and git would keep the history. The [Software Factory workshop](https://maven.com/learnwithparam/claude-code-software-factory) covers that.
