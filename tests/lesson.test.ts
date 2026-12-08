@@ -20,6 +20,6 @@ test("a page missing a part fails", () => {
 });
 
 test("a step with no Fix line fails", () => {
-  const broken = readme.replace("**Fix if stuck:** run `bun --version`. It must say 1.3 or newer.", "");
+  const broken = readme.replace("**Fix if stuck:** run `bun --version`. Use Bun 1.3 or a newer one.", "");
   expect(shapeProblems(broken).some((p: string) => p.includes("Fix if stuck"))).toBe(true);
 });

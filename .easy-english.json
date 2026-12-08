@@ -1,0 +1,870 @@
+{
+ "easy": {
+  "839b93251104": 1,
+  "209853272cfb": 1,
+  "08b4d1611173": 1,
+  "672738816607": 1,
+  "a346e74d85f8": 1,
+  "3fcff5e0ad92": 1,
+  "6d43db53b4bd": 1,
+  "3ce185c04d39": 1,
+  "625adcafc379": 1,
+  "e7bedf5e108f": 1,
+  "308204d88045": 1,
+  "8b67a2884800": 1,
+  "06d9efea0bcb": 1,
+  "ad08c651919f": 1,
+  "c3e46f4ee19f": 1,
+  "260f4b81c4ae": 1,
+  "ce69e499c0f8": 1,
+  "5a4449bfa951": 1,
+  "457e5d1e3eb7": 1,
+  "5c1ca7fc1756": 1,
+  "321f054d109c": 1,
+  "5de74eeae168": 1,
+  "3790458435d9": 1,
+  "6099be1567c3": 1,
+  "c6d574f544a8": 1,
+  "cb482e338ff6": 1,
+  "5023becdd5d0": 1,
+  "182883ae86ef": 1,
+  "dbb3bb625e90": 1,
+  "1832e7d445f4": 1,
+  "f927436df9de": 1,
+  "b04f959a8331": 1,
+  "9f16f627506e": 1,
+  "a98ec21c38c9": 1,
+  "ca4ffd75671c": 1,
+  "4d7f9425c21c": 1,
+  "d18bcc402ecc": 1,
+  "8942295bc80b": 1,
+  "3eaaa0e55789": 1,
+  "50aee8104d67": 1,
+  "5d728b1ae8f2": 1,
+  "a5d32055bc9f": 1,
+  "c62dbba301dc": 1,
+  "713ab8a81401": 1,
+  "d59250f5a374": 1,
+  "f91bcb19cf27": 1,
+  "bcf31a8d4d2a": 1,
+  "dc0c785a1737": 1,
+  "979e7de18b35": 1,
+  "0a1f322c00a6": 1,
+  "aac73f0bfd76": 1,
+  "7ec907775752": 1,
+  "09e747f1c5d0": 1,
+  "92bd323d629b": 1,
+  "8ef2a5ec1c6a": 1,
+  "c15d9afbaeb1": 1,
+  "83b791b234d8": 1,
+  "7ed4deb6ee91": 1,
+  "b6156a8b7d8f": 1,
+  "b14b64146a18": 1,
+  "0cebd0e02492": 1,
+  "225140130428": 1,
+  "1b22359f19d1": 1,
+  "5619e0ef0f00": 1,
+  "2335b90d352e": 1,
+  "ef5bdfa309c8": 1,
+  "0e1c9aebdc16": 1,
+  "9d977c341444": 1,
+  "d971fd570513": 1,
+  "9a37df31f6bd": 1,
+  "3b3741467dfd": 1,
+  "679adb5dff83": 1,
+  "c45037786e02": 1,
+  "607e3c411f7a": 1,
+  "71d1c84eb23c": 1,
+  "3894c0ca41d0": 1,
+  "8a58847bebf1": 1,
+  "bb0f2d570c04": 1,
+  "20ee55374088": 1,
+  "bbc875a2eb9c": 1,
+  "4cc2bbc460af": 1,
+  "06aec3cb71ee": 1,
+  "9c3f72db92d5": 1,
+  "9d8725911f81": 1,
+  "2bc920da59a9": 1,
+  "cf6bf01644be": 1,
+  "d642e2d81136": 1,
+  "2e81939bee86": 1,
+  "772073df5793": 1,
+  "34a92170f97d": 1,
+  "f29f0658e683": 1,
+  "ecf34c882ecd": 1,
+  "9261651dc803": 1,
+  "d179a31db3b8": 1,
+  "ccb58613ee93": 1,
+  "37966cfa369c": 1
+ },
+ "judged": {
+  "54f45f0b6b98ca8e": {
+   "verdict": "hard",
+   "gap": "\"get mixed up\" is a passive with no doer. Use \"you mix up your notes.\""
+  },
+  "6c9dfbafc78b9193": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "3d429e01698d5830": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "1615ce3d91e82ccb": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "2e85ba2e009da3fc": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "90116b66d45a4bc2": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "14de35dcb29b785a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c4e1ccdd4681fe5d": {
+   "verdict": "hard",
+   "gap": "\"Who it is for\" has no verb, so it is a label, not a sentence. Use \"This is who it is for.\""
+  },
+  "9ff3fe7d791eaf8c": {
+   "verdict": "hard",
+   "gap": "\"Engineers\" is a job word a 12-year-old does not use daily, and the whole line has no main verb. Use \"Engineers and managers use Claude Code every day.\""
+  },
+  "43c94a5628c38206": {
+   "verdict": "hard",
+   "gap": "\"People who run more than one brand and keep mixing them up\" has no main verb. Use \"Some people run more than one brand and keep mixing them up.\""
+  },
+  "4b6b6823d0692dae": {
+   "verdict": "hard",
+   "gap": "\"Not for you\" has no verb, and \"hosts\" is a hosting term, not a plain word. Use \"This is not for you if you want a company to run an app for you.\""
+  },
+  "761c097f9e7a5f60": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "06630b70f24b6605": {
+   "verdict": "hard",
+   "gap": "'the folder of notes plus the small program' has no verb, so it is not a full sentence; use 'It is a folder of notes and a small program that saves and finds them.'"
+  },
+  "55e2c62fe26cb605": {
+   "verdict": "hard",
+   "gap": "'the folder named vault/' has no verb, so it is not a full sentence; use 'The folder is named vault/.'"
+  },
+  "364d5e8dae81658f": {
+   "verdict": "hard",
+   "gap": "'is saved there' hides who saves the note; use 'The program saves every note there as one file.'"
+  },
+  "ab0f1ebce7805a51": {
+   "verdict": "hard",
+   "gap": "'the window where you type commands' has no verb, so it is not a full sentence; use 'The terminal is the window where you type commands.'"
+  },
+  "b95ee54eb67b23a8": {
+   "verdict": "hard",
+   "gap": "'a standard way for other apps to use a tool' has no verb, so it is not a full sentence; use 'MCP is a standard way for other apps to use a tool.'"
+  },
+  "0d07909bde165858": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "3ab5ef09b28cd1a0": {
+   "verdict": "hard",
+   "gap": "'a short file of steps' has no main verb, so it is not a full sentence; use 'A skill is a short file of steps that Claude reads only when a job needs it.'"
+  },
+  "372388981c094e46": {
+   "verdict": "hard",
+   "gap": "'a small script that runs on its own' has no main verb, and 'script' is not explained on the page; use 'A hook is a small program that runs by itself when something happens, such as a new chat starting.'"
+  },
+  "2911dc96a68159d6": {
+   "verdict": "hard",
+   "gap": "'the mark a note gets, good or bad' has no verb, so it is not a full sentence; use 'A rating is the mark a note gets: good or bad.'"
+  },
+  "37dba2c19291e2dd": {
+   "verdict": "hard",
+   "gap": "'unrated' is not explained on the page; use 'A note with no mark has no rating yet.'"
+  },
+  "46c5dab36820cf66": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5a67331519b5227d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "b2e17ad0074977ff": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c2530477ebe38797": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5b0c28e183fec2b0": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "405a791df5c1284b": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "15503edaa2f5f71b": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "93ae38350744cee5": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5753371c75ce0b21": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "b8717c489c48e1a0": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "71207c2be35da75e": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "64dc6119ca50e3bb": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "17e788092a321c23": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "38b04cb54bd95e8f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "6766d87b3e3fae85": {
+   "verdict": "hard",
+   "gap": "\"list only search\" — \"list\" is unclear here and no one is named; use \"you may only use search\" instead."
+  },
+  "03bf4ca18b8855b3": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "7a0f78b68485770d": {
+   "verdict": "hard",
+   "gap": "\"entry\" — use \"note\" instead."
+  },
+  "93c2fdfef5d277c7": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9b3127215f163580": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "831e87cb95e94b31": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5425132ca70049ed": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ec54c425c19b9333": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "4822bee3fe9dfe6d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "073f512a9921c13f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "934a2c34f00726b7": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e6e108c686a75bb0": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "56086f23fb5b8716": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "068fdaec8fadd393": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "f20afa51d1a2afdd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "43b37151899e7cad": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "403d29ebc0bd692c": {
+   "verdict": "hard",
+   "gap": "\"reset\" and \"notes back to the start\" are unclear for a new learner, and \"bun run reset\" is a command so it's fine. Use plain words like \"run bun run reset to set the notes back to how they began\" and keep the rest simple. \"Check\" is also vague; say \"run the test again\" if that's what it means."
+  },
+  "691f22bdb93870dd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c56c6f5a244b3ef4": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8b147bb069d64c78": {
+   "verdict": "hard",
+   "gap": "\"is kept\" is a passive verb with no doer, so it hides who keeps the file. Use plain words such as 'That is where you find CLAUDE.md' or 'Claude Code reads CLAUDE.md from that folder.'"
+  },
+  "0412ae345db4797a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "898d4c8aea078da8": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "f0d66b9c814a37ea": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c8527f00369b752f": {
+   "verdict": "hard",
+   "gap": "Hard words: 'id', 'double square brackets'. Say 'the note's name' and 'the [[ and ]] marks'."
+  },
+  "2f9276ed27d1646a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "2a5d84db07833e84": {
+   "verdict": "hard",
+   "gap": "Hard words: 'graph view' (a noun stacked on a noun). Say 'the graph screen in Obsidian'."
+  },
+  "c18bdcf8c66f123f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "bbe7d67622431b1a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e92ca785fd26353e": {
+   "verdict": "hard",
+   "gap": "Hard words: 'id', 'ids'. Say 'the note's name' and 'the names'."
+  },
+  "b3d9a6a11b835215": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "2221fa31d51e6dfd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "70b755aa5ba9cccb": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "fcf158f80dbf1544": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "0d208da93ac56175": {
+   "verdict": "hard",
+   "gap": "Hard words: 'Both', which points back to the two skills named above. Say 'The ingest and research skills each link...'."
+  },
+  "6fd8f84fc0b0ea2d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "d850f78ec37f7213": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "2fa45df2983b1ec6": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8fb4a11e13b0a671": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "228100bcd00cdd2e": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "7bf1777bceb7c9c3": {
+   "verdict": "hard",
+   "gap": "\"reuse\": say \"use again\""
+  },
+  "e73dcaac204d9d08": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "aae03d4006ac6eea": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "79de1a5f94b1ee5a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "14fa42d79724e0c9": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9d2437c6e3da94fe": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8f1177edaa02a08b": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "1978caef3573fddc": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5f3f5b2974691552": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "cfd5d4cba759f92f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9c4e9cc038bfad5e": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "407e072e32cb0151": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "f9f4dd49a2a7f999": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c89bc12405fda216": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "7053e0dee79f4e75": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "a13604f9df4c9a75": {
+   "verdict": "hard",
+   "gap": "'and git would keep the history': two ideas joined by 'and'. Split into two short sentences, one for each idea."
+  },
+  "2f9fc5c773d228d5": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ffaf519ed59143a9": {
+   "verdict": "hard",
+   "gap": "\"brand\" → \"company\" or \"business\""
+  },
+  "214b56545be46fcd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e38e27a0ea642a33": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e0c0c3fa618d328b": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c93903c9a19db40b": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ad100b43e5c9dc59": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "d39442ec329ade28": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "0fce1be75020bf31": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "0cfe25e664e6830a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8716a5c8b3b5dae9": {
+   "verdict": "hard",
+   "gap": "\"brand\" → \"company\" or \"business\""
+  },
+  "303f1c7db2f3f527": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e697dd8d38090b45": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "20ea6c7dab79fed6": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "00a4904bbb7bba2d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "46f208c9737d9ccd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "941fc17d27b276ff": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5bc137c6d46fffe7": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "eb71534da54b4b86": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "a29e9ba68fa32e07": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "089c78df2f407be2": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9d3785dff8e57a91": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "2565533ad18d28e6": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "57e59ba4d80ef0c3": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "4f8a7dedc9dac646": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "f91c8429b0c39e63": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "48ec57335adf437f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "217d544419793542": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "253b6de242ec9b02": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8cabac0474e9f79f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8192b2ab13fabafa": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "cf73c63a0c85c988": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "d96b2283e742cedb": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "a8c06c8884a4b5d8": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "6fcd62313f84c372": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9fc3cd82f11a82f2": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "da439aa1d6b2b649": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "51e38f44dc21347e": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9f98a151c6dd4d45": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "5b156203e4d33cfa": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "f683953a1dcd32a6": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c7bd40c01d283d02": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ad0c2f71b294277d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "deeae31c65a4cceb": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9150a44ed8fbeef5": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "9453986e3d6ef82d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "72f5c402e9688410": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "f44ad1a2ee14b75d": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "dd9d20577aa918e0": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "6fdd14852a9084ca": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "8c734fa043a30688": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "47bdf52072ad6a6f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ec46b634ca99f9e4": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ce5c10f3730c3e18": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "235f5437695bddfd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "7c0c8bb2580249d8": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "996a42ce94f68d79": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "3ece4e940bb7f893": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "33c5d6e04ac3cca6": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "cca96cde36ce761b": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "26b980ff76f0b424": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "1b16b13c3ed0ac97": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "037c35d17fc070f4": {
+   "verdict": "hard",
+   "gap": "\"graph screen\" stacks one noun on another for a screen the reader has not met. Use \"the screen that draws the picture\"."
+  },
+  "2aa97d89a7a70bf8": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "67bcb20dc0b7714e": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "aa5e26fe2f8dd8fc": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "49d98a69269d8650": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "c866b9ca2b17ab14": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "b55722593b02b2fd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e93067b572e8e4cc": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "6f2b7273a3f2ce7e": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "53147526afeb5ef4": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "b63160ef4994ae57": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ef86ed5dbc558667": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "54584e301af5486c": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "390048eab4c82682": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "1a5f6576807ba57a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "1483eaa4757165f7": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "764ce931bbc36968": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "97b326bbb584c2b5": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "82ced7b37720f794": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "05fb29101976f340": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "661b9029b778bb44": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "d2553fafd2221c97": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "b221c20f72f4ed8f": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "fb562d8e9f77f501": {
+   "verdict": "hard",
+   "gap": "Quote 'a wrong company, type or rating never save': the noun list has no clear doer and 'never save' is hard to follow. Plain words: 'why is a note not saved outside vault/ when its company, type, or rating is wrong?'"
+  },
+  "00fb9bac2299c55c": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "57a1c7bb747406ab": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "4e3a35f5ac534533": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "452fd40500473028": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "2dccd14d452fa58a": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ec92ca5a30a4c6eb": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "79391c5791d4a5cd": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "dd2d400839e11dc6": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "002a8cdd3ec4dcbf": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "e491cd9d000d3c16": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "de8bce5f521ae743": {
+   "verdict": "hard",
+   "gap": "\"can a note never be saved\" uses a passive verb with no doer. Use \"why can't you ever save a note outside\" instead."
+  },
+  "38ae2a06e79cacd2": {
+   "verdict": "easy",
+   "gap": ""
+  },
+  "ff2d41efce48a9fb": {
+   "verdict": "hard",
+   "gap": "\"It\" names no thing in the sentence, so the reader cannot tell what must be 1.3 or newer. \"say\" is unclear here. Name the tool in the sentence instead, such as \"Your Bun version must be 1.3 or newer.\""
+  },
+  "e13e25465bc001ac": {
+   "verdict": "hard",
+   "gap": "\"Bun\" is a tool name the learner installs, so it is fine, but \"version\" and \"newer\" are the hard words here; use \"Your Bun must be version 1.3 or later\" or \"Use Bun 1.3 or a newer one\"."
+  },
+  "e9b73a36365d4b3a": {
+   "verdict": "easy",
+   "gap": ""
+  }
+ }
+}
