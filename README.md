@@ -61,16 +61,16 @@ tests/             tests that run on a copy of the vault
 ```
 
 ### Why each piece exists
-| Piece | What it does | Why it exists |
-| --- | --- | --- |
-| CLAUDE.md | Lists the rules | Claude reads it on every turn, so keep it short |
-| brands/ | Says what good and bad mean for each company | A rating needs a rule to compare with |
-| skills | Hold the steps for ingest and draft | A skill loads only when its job comes up |
-| inbox/ | Holds raw items | You can always check a note against its source |
-| brain.ts | Adds, finds, changes and removes notes | One place for the logic, so both ways in agree |
-| cli.ts | Runs the brain jobs from a terminal | Claude Code runs it with bash, and it costs little room |
-| mcp.ts | Offers the same jobs as MCP tools | Claude Desktop or Cursor can use the same brain |
-| vault/ | Stores each note as a Markdown file | You can read, search and track every change with git |
+| Piece | What it does, and why |
+| --- | --- |
+| CLAUDE.md | Lists the rules. Claude reads it on every turn, so keep it short. |
+| brands/ | Says what good and bad mean for each company. A rating needs a rule to compare with. |
+| skills | Hold the steps for ingest and draft. A skill loads only when its job comes up. |
+| inbox/ | Holds raw items. You can always check a note against its source. |
+| brain.ts | Adds, finds, changes and removes notes. One place for the logic, so both ways in agree. |
+| cli.ts | Runs the brain jobs from a terminal. Claude Code runs it with bash, and it costs little room. |
+| mcp.ts | Offers the same jobs as MCP tools. Claude Desktop or Cursor can use the same brain. |
+| vault/ | Stores each note as a Markdown file. You can read, search and track every change with git. |
 
 ### Trust boundaries
 - Claude may write only in `vault/`. `.claude/settings.json` lists the commands it may run without asking. It allows every command the brain can run, so a live demo never stops to ask. In a real team, run `search` on its own.
