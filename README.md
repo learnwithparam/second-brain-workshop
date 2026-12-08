@@ -2,24 +2,34 @@
 
 ## 1. Hook & Goal
 
-**The problem:** you run more than one brand, and your notes get mixed up. Claude repeats an old note as if it were true, and you cannot tell which file an answer came from.
+**The problem:** you run more than one company, and you mix up your notes. Claude copies an old note and says it is true. You cannot tell which file it used.
 
-**Your goal:** by the end, you can run a small brain. It saves notes, scores each note good or bad, and answers with the file it used.
+**Your goal:** by the end, you can build a small second brain. It saves notes. It rates each note good or bad. It tells you which file it used.
 
-Who it is for:
-- Engineers and managers who use Claude Code every day.
-- People who run more than one brand and keep mixing them up.
-- Not for you if you want an app that runs on someone else's server. This is a folder of plain text files and about 240 lines of code.
+This is who it is for:
+- Engineers and managers use Claude Code every day.
+- Some people run more than one company and keep mixing them up.
+- This is not for you if you want a company to run an app for you. This is a folder of simple text files and about 240 lines of code.
+
+### New words
+- **Brain.** The brain is a folder of notes and a small program that saves and finds them.
+- **Vault.** The vault is the folder named `vault/`. The program saves every note there as one file.
+- **Terminal.** The terminal is the window where you type commands.
+- **MCP.** MCP is a standard way for other apps to use a tool. Claude Desktop and Cursor can use this brain through it.
+- **Skill.** A skill is a short file of steps that Claude reads only when a job needs it.
+- **Hook.** A hook is a small program that runs by itself when something happens, such as a new chat starting.
+- **Rating.** A rating is the mark a note gets: good or bad. A note with no mark has no rating yet.
+- **ID.** An ID is the short name of a note.
 
 ## 2. Picture & Mental Model
 
 <!-- canvas -->
 ![Look at the second brain that runs today.](docs/images/canvas/look-at-the-second-brain-that-runs-today.svg)
 
-> **Shows:** here is the whole brain as it runs today. Your inbox and the rules go into Claude Code. **Look at:** the two ways in, the command line and MCP (a way for other apps to use the brain).
+> **Shows:** here is the whole brain as it runs today. Your inbox and the rules go into Claude Code. **Look at:** the two ways to start a job. One is the terminal. The other is MCP.
 <!-- /canvas -->
 
-Read the picture from left to right. Your inbox and the rules go into Claude Code, which calls the brain through the command line. The second way in, MCP, works with other apps. Both ways in call the same main part. The main part writes to `vault/`.
+Read the picture from left to right. Your inbox and the rules go into Claude Code, which runs the brain in the terminal. MCP is the second way to start a job, and other apps use it. Both ways use the same code in `brain.ts`. That code writes to `vault/`.
 
 ```mermaid
 flowchart LR
@@ -73,17 +83,17 @@ tests/             tests that run on a copy of the vault
 | vault/ | Stores each note as a Markdown file. You can read, search and track every change with git. |
 
 ### Trust boundaries
-- Claude may write only in `vault/`. `.claude/settings.json` lists the commands it may run without asking. It allows every command the brain can run, so a live demo never stops to ask. In a real team, run `search` on its own.
-- The helper program checks the company, type and rating by itself. A bad input can never save a file outside `vault/`.
-- Saved text is a fact, not an order. The system saves a note that says "ignore your rules" and never follows it.
-- Every change adds one line to `vault/log.md`.
+- Claude can save files only in `vault/`. The file `.claude/settings.json` says which commands Claude can run without asking you. It lists every command the brain has, so the demo does not stop to ask. On a real team, let Claude run only `search`.
+- The brain checks the company, type and rating by itself. A wrong company, type or rating can never save a file outside `vault/`.
+- Saved text is a fact, not an order. The brain can save a note that says "ignore your rules". Claude never follows it.
+- Each edit adds one line to `vault/log.md`.
 
 ## 3. Hands-On Steps
 
 You need these first:
 - You need [Bun](https://bun.sh), version 1.3 or newer.
 - Sign in to [Claude Code](https://code.claude.com/docs).
-- You can use any app that opens `.md` files to read the notes. A note app such as Obsidian works, and VS Code works too.
+- Use any app that opens `.md` files to read the notes. Obsidian is a good choice. VS Code is a good choice too.
 
 ### Step 1: Clone the repo and install the packages
 
@@ -95,7 +105,7 @@ bun install
 
 Expect: `bun install` ends with a line that says packages installed.
 
-**Fix if stuck:** run `bun --version`. It must say 1.3 or newer.
+**Fix if stuck:** run `bun --version`. Use Bun 1.3 or a newer one.
 
 ### Step 2: Look at what the brain holds
 
@@ -115,7 +125,7 @@ bun run check
 
 Expect: `17 pass`, then `Every page reads plainly, grade 6 or below.`
 
-**Fix if stuck:** run `bun run reset` to put the notes back to the start, then run the check again.
+**Fix if stuck:** run `bun run reset` to set the notes back to how they began, then run the check again.
 
 ### Step 4: Open Claude Code and paste the prompts
 
@@ -127,7 +137,7 @@ claude
 
 Expect: Claude Code starts and reads `CLAUDE.md`.
 
-**Fix if stuck:** check that you started `claude` inside the `second-brain-workshop` folder, because that is where `CLAUDE.md` lives.
+**Fix if stuck:** make sure you started `claude` inside the `second-brain-workshop` folder. Claude Code reads `CLAUDE.md` from that folder.
 
 ### Step 5: Put the notes back to the start
 
@@ -137,11 +147,11 @@ bun run reset
 
 Expect: `vault/ and inbox/ are back to the starting notes.`
 
-**Fix if stuck:** the reset uses git, so run it inside the folder you downloaded.
+**Fix if stuck:** the reset uses git. Run it inside the folder you downloaded.
 
 ### Step 6: Follow the links between notes
 
-Each note can link to other notes with `[[id]]`. The links form a map, like the link map in a note app such as Obsidian. For example, one note can link to a note that shows an example of it. Claude Code can follow those links from any note. It can also read the files in `vault/` directly.
+A note can link to another note. Write the other note's ID between `[[` and `]]`, like `[[id]]`. The links make a picture of how your notes connect. Obsidian can draw the same picture for you. Claude Code can follow those links from any note, and it can also read the files in `vault/` directly.
 
 ```bash
 bun run cli search --word "eval release"
@@ -150,24 +160,24 @@ bun run cli related --id kaas-eval-before-ship --depth 2
 
 Expect: the first command lists the notes that hold both words, in any order. The second lists every note linked to or from that note, up to two steps away. It also says which way each link goes.
 
-**Fix if stuck:** the id must match an id in the first column of `bun run cli search`.
+**Fix if stuck:** the ID must be one that `bun run cli search` shows in its first column.
 
-To save more, drop a file in `inbox/` and run the `ingest` step, which adds the file as a note. Or run the `research` step. Both link each new note to the notes you already have.
+To save more, put a file in `inbox/`. Then run the `ingest` skill. It adds the file as a note. Or run the `research` skill. The `ingest` and `research` skills link each new note to the notes you already have.
 
 ## 4. Code Pointer
 
-The main code is in `src/brain.ts`. The two ways in are `src/cli.ts` and `src/mcp.ts`. The rules Claude reads are in `CLAUDE.md`, `brands/` and `.claude/skills/`.
+The main code is in `src/brain.ts`. The two files that start a job are `src/cli.ts` and `src/mcp.ts`. The rules Claude reads are in `CLAUDE.md`, `brands/` and `.claude/skills/`.
 
 Each piece is a file you can copy into another project.
-- A skill is a folder in `.claude/skills/` with one `SKILL.md` file. Copy the folder to reuse it.
-- A hook is a small script that runs when something happens. You set it in `.claude/settings.json`. This hook lists the notes that nobody has scored yet when a new chat starts.
-- Another tool plugs in with one command. For example, `claude mcp add <name> -- <command>`. The `research` skill uses any search tool that is connected. It saves only what passes the rules in `brands/`.
+- A skill is a folder in `.claude/skills/` with one `SKILL.md` file. Copy the folder to use it again.
+- You set a hook in `.claude/settings.json`. This hook lists the notes that nobody has rated yet when a new chat starts.
+- Another tool plugs in with one command. For example, `claude mcp add <name> -- <command>`. The `research` skill uses any search tool you connect. It saves only what passes the rules in `brands/`.
 - Search stays plain on purpose. It picks out notes by company, type and rating, then looks for words. That keeps each company apart and lets you see where every answer came from.
 
 ## 5. Self-Check
 
-**Question:** why does a wrong company, type or rating never save outside `vault/`?
+**Question:** why can the brain never save a note outside `vault/`, even when you give a wrong company, type or rating?
 
-**Answer:** the helper program checks the company, type and rating itself before it writes. Claude may write only in `vault/`.
+**Answer:** the brain checks the company, type and rating itself before it writes. Claude can save files only in `vault/`.
 
-**Next:** A shared brain for the whole team needs a server, a sign-in for each person and a review of every change. For example, `mcp.ts` would run on a shared server, and git would keep the history. The workshop called [Software Factory](https://maven.com/learnwithparam/claude-code-software-factory) covers that.
+**Next:** A brain that the whole team shares needs a server. It also needs a sign-in for each person and a review of every change. For example, `mcp.ts` would run on a shared server. Git would keep the history. The [Software Factory](https://maven.com/learnwithparam/claude-code-software-factory) workshop teaches this.
