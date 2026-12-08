@@ -1,13 +1,13 @@
 # learnwithparam
 
-Who reads it: engineers, engineering managers and product managers who build with AI agents.
+Who reads it: software builders and their team leads who build with AI helpers.
 
 ## Good
-- Shows how the system is built, with a diagram or a real file.
+- Shows how the app is made, with a picture or a real file.
 - Gives a number or a result you can check.
-- Teaches one idea a reader can try in a day.
+- It teaches one idea that a reader can try in one day.
 
 ## Bad
-- Hype with no design behind it ("AI will change everything").
-- A list of prompts with no reason why they work.
-- A tool demo that has no failure case.
+- Big claims with no plan behind them ("AI will change everything").
+- A list of questions to ask the AI, with no reason why they work.
+- A demo of a tool that never shows when it breaks.
