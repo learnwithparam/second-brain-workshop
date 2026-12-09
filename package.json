@@ -9,7 +9,7 @@
     "words": "node scripts/check-words.mjs",
     "plain": "node scripts/plain-rules.mjs README.md",
     "types": "bunx tsc --noEmit",
-    "check": "bun test && bun run types && bun run words && bun run plain"
+    "check": "bun test && bun run types && bun run words && bun run plain && node scripts/app-hook.mjs README.md"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",

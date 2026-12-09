@@ -2,6 +2,8 @@
 
 ## 1. Hook & Goal
 
+**The app:** A second brain. It is a folder of simple text notes that Claude Code reads and writes, with a little code to rate them.
+
 **The problem:** you run more than one company, and you mix up your notes. Claude copies an old note and says it is true. You cannot tell which file it used.
 
 **Your goal:** by the end, you can build a small second brain. It saves notes. It rates each note good or bad. It tells you which file it used.
