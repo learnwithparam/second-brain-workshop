@@ -180,4 +180,4 @@ Each piece is a file you can copy into another project.
 
 **Answer:** the brain checks the company, type and rating itself before it writes. Claude can save files only in `vault/`.
 
-**Next:** A brain that the whole team shares needs a server. It also needs a sign-in for each person and a review of every change. For example, `mcp.ts` would run on a shared server. Git would keep the history. The [Software Factory](https://maven.com/learnwithparam/claude-code-software-factory) workshop teaches this.
+**Next:** A brain that the whole team shares needs a server. It also needs a sign-in for each person and a review of every change. For example, `mcp.ts` runs on a shared server. Git keeps the history. The [Software Factory](https://maven.com/learnwithparam/claude-code-software-factory) workshop teaches this.
