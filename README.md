@@ -27,9 +27,9 @@ This is who it is for:
 
 <!-- canvas -->
 ![Look at the second brain that runs today.](docs/images/canvas/look-at-the-second-brain-that-runs-today.svg)
-<!-- /canvas -->
 
 > **Shows:** here is the whole brain as it runs today. Your inbox and the rules go into Claude Code. **Look at:** the two ways to start a job. One is the terminal. The other is MCP.
+<!-- /canvas -->
 
 Read the picture from left to right. Your inbox and the rules go into Claude Code, which runs the brain in the terminal. MCP is the second way to start a job, and other apps use it. Both ways use the same code in `brain.ts`. That code writes to `vault/`.
 
